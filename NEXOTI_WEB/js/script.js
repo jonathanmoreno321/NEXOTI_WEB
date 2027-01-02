@@ -64,3 +64,26 @@ if (yearElement) {
 // 4. MENSAJE EN CONSOLA PARA COMPROBAR CARGA
 
 console.log("NEXOTI | Soporte TI cargado correctamente.");
+
+
+const faqForm = document.getElementById("faq-form");
+
+if (faqForm) {
+    faqForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const question = document.getElementById("faq-question").value.trim();
+
+        if (!question) return;
+
+        const message = "Hola NEXOTI, tengo una pregunta:\n\n" + question;
+
+        const whatsappURL =
+            "https://wa.me/573189947593?text=" +
+            encodeURIComponent(message);
+
+        window.open(whatsappURL, "_blank");
+
+        faqForm.reset();
+    });
+}
