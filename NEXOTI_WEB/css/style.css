@@ -705,3 +705,106 @@ button:focus-visible {
     }
 }
 
+
+/* =====================================
+   NEXOTI | PREGUNTAS FRECUENTES
+===================================== */
+
+.faq-list {
+    display: grid;
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto 45px;
+}
+
+.faq-item {
+    background: linear-gradient(145deg, #102945, #0b1d35);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 24px;
+    transition: .3s ease;
+}
+
+.faq-item:hover {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+}
+
+.faq-item summary {
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 30px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: -3px;
+    color: var(--cyan);
+    font-size: 24px;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    color: var(--text);
+    line-height: 1.7;
+    margin-top: 16px;
+}
+
+.faq-contact {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.faq-contact textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    margin: 18px 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #071426;
+    color: var(--white);
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+}
+
+.faq-contact textarea:focus {
+    outline: none;
+    border-color: var(--cyan);
+}
+
+.faq-contact button {
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .faq-item {
+        padding: 17px;
+    }
+
+    .faq-item summary {
+        font-size: 15px;
+    }
+
+    .faq-contact {
+        padding: 22px;
+    }
+
+    .faq-contact button {
+        width: 100%;
+    }
+}
